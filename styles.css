@@ -1,0 +1,97 @@
+/* ==============================
+   Fliprly Custom Styles
+============================== */
+
+/* Brand colors */
+.text-primary {
+  color: #2563eb !important;
+}
+
+.bg-primary {
+  background-color: #2563eb !important;
+}
+
+.bg-light {
+  background-color: #f9fafb !important;
+}
+
+/* Demo Project Badge */
+.navbar .badge {
+  font-size: 0.75rem;
+  padding: 0.35em 0.6em;
+  border-radius: 0.25rem;
+}
+
+/* Hero card highlight */
+.hero-card {
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+/* Focus states for accessibility */
+.form-control:focus-visible,
+.btn:focus-visible,
+a:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 2px;
+}
+
+/* Minor spacing & text color tweaks */
+.hero-text p,
+.marketplace-highlights p,
+.features p,
+.metrics p,
+.sellers p {
+  color: #334155;
+}
+
+/* Links hover/focus */
+a.text-primary:hover,
+a.text-primary:focus-visible {
+  color: #1d4ed8 !important;
+  text-decoration: underline;
+}
+
+/* Skip-to-content link */
+.visually-hidden-focusable {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.visually-hidden-focusable:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0.5rem 1rem;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Footer tweaks */
+footer {
+  font-size: 0.9rem;
+}
+
+/* Mobile-First tweaks */
+@media (max-width: 576px) {
+  .hero-card ul {
+    padding-left: 1rem;
+  }
+
+  .btn-lg {
+    width: 100%;
+  }
+
+  .form-control,
+  .form-control:focus-visible {
+    font-size: 1rem;
+  }
+}
